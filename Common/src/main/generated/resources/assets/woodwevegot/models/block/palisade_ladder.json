@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/ladder",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "woodwevegot:block/palisade/ladder",
+    "texture": "woodwevegot:block/palisade/ladder"
+  }
+}

@@ -1,4 +1,6 @@
 # 2.3.0
+- Add Support for BWG's Winters & Wonders Update (2.7.0)
+- Compress Assets
 - Register Chests, Trapped Chests, and Barrels with new InvWrapper for Capabilities.ItemHandler.BLOCK
 
 # 2.2.4

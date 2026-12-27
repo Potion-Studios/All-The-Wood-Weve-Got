@@ -3,9 +3,9 @@ name: Build Gradle for Pull Request
 on:
   pull_request:
     branches:
-      - 1.21.11
-      - 1.21.1
       - 1.20.1
+      - 1.21.1
+      - 1.21.11
     types:
       - synchronize
       - opened

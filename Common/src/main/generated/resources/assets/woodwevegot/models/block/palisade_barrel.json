@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "woodwevegot:block/palisade/barrel_bottom",
+    "side": "woodwevegot:block/palisade/barrel_side",
+    "top": "woodwevegot:block/palisade/barrel_top"
+  }
+}

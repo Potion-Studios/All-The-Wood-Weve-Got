@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "biomeswevegone:frosted_fir_planks"
+    },
+    "S": {
+      "item": "biomeswevegone:frosted_fir_slab"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "P P",
+    "PSP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "woodwevegot:frosted_fir_barrel"
+  }
+}
